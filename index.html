@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Portfolio | Lucknow University</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Lucknow University </h1>
+        <h1>teacher Portfolio </h1>
+    <input type="text" id="searchBar" placeholder="Search teacher by name or subject...">
+  </header>
+
+  <section id="faculty-list" class="faculty-container">
+    <!-- Faculty cards -->
+    <div class="faculty-card" onclick="openProfile('teacher.html?name=Dr.%20Anjali%20Verma')">
+      <img src="https://via.placeholder.com/150" alt="Dr. Anjali Verma">
+      <h3>Dr. Anjali Verma</h3>
+      <p>Associate Professor, Physics Department</p>
+    </div>
+
+    <div class="faculty-card" onclick="openProfile('teacher.html?name=Mr.%20Rohit%20Singh')">
+      <img src="https://via.placeholder.com/150" alt="Mr. Rohit Singh">
+      <h3>Mr. Rohit Singh</h3>
+      <p>Assistant Professor, Computer Science</p>
+    </div>
+
+    <div class="faculty-card" onclick="openProfile('teacher.html?name=Dr.%20Meera%20Sharma')">
+      <img src="https://via.placeholder.com/150" alt="Dr. Meera Sharma">
+      <h3>Dr. Meera Sharma</h3>
+      <p>Head of Department, English Literature</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Lucknow University | Faculty Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

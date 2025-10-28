@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="teacherName">Teacher Name</h1>
+    <a href="index.html" class="back-btn">← Back to Faculty List</a>
+  </header>
+
+  <section class="profile-section">
+    <img src="https://via.placeholder.com/200" alt="Profile Photo" id="profileImage">
+
+    <div class="details">
+      <h2 id="designation">Designation</h2>
+      <p><strong>Department:</strong> <span id="department"></span></p>
+      <p><strong>Qualification:</strong> <span id="qualification"></span></p>
+      <p><strong>Experience:</strong> <span id="experience"></span></p>
+      <p><strong>Subjects:</strong> <span id="subjects"></span></p>
+      <p><strong>Contact:</strong> <span id="email"></span></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Lucknow University | Faculty Portfolio</p>
+  </footer>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const teacherName = urlParams.get('name');
+
+    const teachers = {
+      "Dr. Anjali Verma": {
+        image: "https://via.placeholder.com/200",
+        designation: "Associate Professor",
+        department: "Physics",
+        qualification: "Ph.D. in Quantum Mechanics",
+        experience: "12 Years",
+        subjects: "Quantum Physics, Electromagnetism",
+        email: "anjali.verma@lu.ac.in"
+      },
+      "Mr. Rohit Singh": {
+        image: "https://via.placeholder.com/200",
+        designation: "Assistant Professor",
+        department: "Computer Science",
+        qualification: "M.Tech in AI",
+        experience: "8 Years",
+        subjects: "Web Development, Data Structures",
+        email: "rohit.singh@lu.ac.in"
+      },
+      "Dr. Meera Sharma": {
+        image: "https://via.placeholder.com/200",
+        designation: "Head of Department",
+        department: "English Literature",
+        qualification: "Ph.D. in Postcolonial Studies",
+        experience: "15 Years",
+        subjects: "Poetry, Indian English Literature",
+        email: "meera.sharma@lu.ac.in"
+      }
+    };
+
+    const data = teachers[teacherName];
+    if (data) {
+      document.getElementById("teacherName").textContent = teacherName;
+      document.getElementById("profileImage").src = data.image;
+      document.getElementById("designation").textContent = data.designation;
+      document.getElementById("department").textContent = data.department;
+      document.getElementById("qualification").textContent = data.qualification;
+      document.getElementById("experience").textContent = data.experience;
+      document.getElementById("subjects").textContent = data.subjects;
+      document.getElementById("email").textContent = data.email;
+    }
+  </script>
+</body>
+</html>
